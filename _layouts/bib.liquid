@@ -34,6 +34,10 @@
     <p class="status">
       {%- if type == 'article' -%}
         {{ entry.journal | escape }}, {{ entry.year }}
+      {%- elsif type == 'inproceedings' -%}
+        {{ entry.abbr | default: entry.booktitle | escape }}
+        {{ entry.year -}}
+        {%- if entry.status %} · {{ entry.status | escape }}{% endif %}
       {%- elsif type == 'patent' -%}
         {{ entry.number }}, {{ entry.year }}
       {%- elsif entry.archiveprefix == 'arXiv' -%}
