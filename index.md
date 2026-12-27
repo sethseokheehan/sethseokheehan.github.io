@@ -2,7 +2,7 @@
 layout: home
 title: "Seth Seokhee Han"
 permalink: /
-availability: "Until April 2028, I’m on leave to serve in the <a href='https://www.army.mil.kr/english/index.do'>Republic of Korea Army</a>. Replies may be slow, but I read every email and am happy to talk research."
+availability: "I am currently on leave from Dartmouth to complete my mandatory military service in the <a href='https://www.army.mil.kr/english/index.do'>Republic of Korea Army</a> through April 2028. I remain active in research and welcome opportunities to collaborate."
 ---
 
 I work on robust computer vision, with a focus on anomaly detection and segmentation under distribution shift.

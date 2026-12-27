@@ -36,7 +36,10 @@
         {{ entry.journal | escape }}, {{ entry.year }}
       {%- elsif type == 'inproceedings' -%}
         {{ entry.abbr | default: entry.booktitle | escape -}}
-        {%- if entry.presentation == 'Oral' %} (<strong class="presentation-oral">Oral</strong>){% endif -%}, {{ entry.year -}}
+        {%- if entry.presentation == 'Oral' %}
+          (<strong class="presentation-oral">Oral</strong>)
+        {%- endif -%}
+        , {{ entry.year -}}
         {%- if entry.status and entry.presentation != 'Oral' %} · {{ entry.status | escape }}{% endif %}
       {%- elsif type == 'patent' -%}
         {{ entry.number }}, {{ entry.year }}

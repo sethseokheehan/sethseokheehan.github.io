@@ -5,7 +5,9 @@
     <h2 id="pubs-h">Publications</h2>
     {{ cards }}
     {% if cards contains '*' %}
-      <p class="legend">* denotes equal contribution{% if cards contains '†' %}; † denotes corresponding author{% endif %}</p>
+      <p class="legend">
+        * denotes equal contribution{% if cards contains '†' %}; † denotes corresponding author{% endif %}
+      </p>
     {% endif %}
   </section>
 {% endif %}
