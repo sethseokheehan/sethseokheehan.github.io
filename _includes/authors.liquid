@@ -1,4 +1,4 @@
-{%- comment -%} Author list from entry.author_array; author+an flags: highlight = bold, equal = *. {%- endcomment -%}
+{%- comment -%} Author list from entry.author_array; author+an flags: highlight = bold, equal = *, corresponding = †. {%- endcomment -%}
 {%- assign anns = entry['author+an'] | split: ';' -%}
 {%- for a in entry.author_array -%}
   {%- assign flags = '' -%}
@@ -9,6 +9,7 @@
   {%- endfor -%}
   {%- assign name = a.first | append: ' ' | append: a.last -%}
   {%- if flags contains 'equal' -%}{%- assign name = name | append: '*' -%}{%- endif -%}
+  {%- if flags contains 'corresponding' -%}{%- assign name = name | append: '†' -%}{%- endif -%}
   {%- if flags contains 'highlight' -%}
     <strong>{{ name }}</strong>
   {%- else -%}
