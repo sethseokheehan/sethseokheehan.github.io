@@ -16,6 +16,8 @@
   {%- else -%}
     {{ name }}
   {%- endif -%}
-  {%- if marks != '' -%}<sup>{{ marks }}</sup>{%- endif -%}
+  {%- if marks != '' -%}
+    <sup>{{ marks }}</sup>
+  {%- endif -%}
   {%- unless forloop.last -%}, {% endunless -%}
 {%- endfor -%}
