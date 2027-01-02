@@ -8,12 +8,14 @@
     {%- if n == forloop.parentloop.index -%}{%- assign flags = pair[1] -%}{%- endif -%}
   {%- endfor -%}
   {%- assign name = a.first | append: ' ' | append: a.last -%}
-  {%- if flags contains 'equal' -%}{%- assign name = name | append: '*' -%}{%- endif -%}
-  {%- if flags contains 'corresponding' -%}{%- assign name = name | append: '†' -%}{%- endif -%}
+  {%- assign marks = '' -%}
+  {%- if flags contains 'equal' -%}{%- assign marks = marks | append: '*' -%}{%- endif -%}
+  {%- if flags contains 'corresponding' -%}{%- assign marks = marks | append: '†' -%}{%- endif -%}
   {%- if flags contains 'highlight' -%}
     <strong>{{ name }}</strong>
   {%- else -%}
     {{ name }}
   {%- endif -%}
+  {%- if marks != '' -%}<sup>{{ marks }}</sup>{%- endif -%}
   {%- unless forloop.last -%}, {% endunless -%}
 {%- endfor -%}
